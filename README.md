@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Hi, I'm Hussain Khan 👋<br><br>Designer • Developer • Product Builder<br><br>I build modern websites, digital products, and SaaS applications with a focus on user experience, performance, and clean design.<br><br>## What I'm working on<br><br>- 🌐 Premium websites<br>- 📱 Mobile applications<br>- ⚡ SaaS products<br>- 🤖 AI-powered tools<br><br>## Currently Learning<br><br>- React<br>- Next.js<br>- TypeScript<br>- AI Engineering<br><br>## Tech Stack<br><br>Figma • HTML • CSS • JavaScript • React • Next.js • Tailwind CSS • Node.js • Git<br><br>## Let's Connect<br><br>🌐 https://hussainkhan.co.in<br><br>📧 hello@hussainkhan.co.in
+# Hi, I'm Hussain Khan 👋<br><br>Designer • Developer • Product Builder<br><br>I build modern websites, digital products, and SaaS applications with a focus on user experience, performance, and clean design.<br><br>## What I'm working on<br><br>- 🌐 Premium websites<br>- 📱 Mobile applications<br>- ⚡ SaaS products<br>- 🤖 AI-powered tools<br>
 
 
 ## 🌐 Socials:
